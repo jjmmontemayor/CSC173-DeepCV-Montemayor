@@ -1,7 +1,7 @@
 # CSC173 Deep Computer Vision Project Progress Report
 **Student:** [Your Name], [ID]  
 **Date:** [Progress Submission Date]  
-**Repository:** [https://github.com/yourusername/&lt;your-course-repo&gt;/tree/main/final-project](https://github.com/yourusername/<your-course-repo>/tree/main/final-project)  
+**Repository:** [https://github.com/yourusername/student-csc173-repository/tree/main/final-project](https://github.com/yourusername/student-csc173-repository/tree/main/final-project)  
 
 
 ## 📊 Current Status
@@ -19,13 +19,13 @@
 - **Preprocessing applied:** Resize(640), normalization, augmentation (flip, rotate, brightness)
 
 **Sample data preview:**
-![Dataset Sample](images/dataset_sample.png)
+![Dataset Sample](results/dataset_sample.png)
 
 ## 2. Training Progress
 
 **Training Curves (so far)**
-![Loss Curve](images/loss_curve.png)
-![mAP Curve](images/map_curve.png)
+![Loss Curve](results/loss_curve.png)
+![mAP Curve](results/map_curve.png)
 
 **Current Metrics:**
 | Metric | Train | Val |

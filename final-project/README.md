@@ -28,7 +28,7 @@
 - [Objective 2: Integrate with decision logic]
 - [Objective 3: Deploy on edge device]
 
-![Problem Demo](images/problem_example.gif)
+![Problem Demo](results/problem_example.gif)
 
 ## Related Work
 - [Paper 1: YOLOv8 for real-time detection [1]]
@@ -42,7 +42,7 @@
 - Preprocessing: Augmentation, resizing to 640x640
 
 ### Architecture
-![Model Diagram](images/architecture.png)
+![Model Diagram](results/architecture.png)
 - Backbone: [e.g., CSPDarknet53]
 - Head: [e.g., YOLO detection layers]
 - Hyperparameters: Table below
@@ -69,11 +69,11 @@ model.train(data='dataset.yaml', epochs=100, imgsz=640)
 | Baseline (YOLOv8n) | 85% | 0.87 | 0.82 | 12 |
 | **Ours (Fine-tuned)** | **92%** | **0.94** | **0.89** | **15** |
 
-![Training Curve](images/loss_accuracy.png)
+![Training Curve](results/loss_accuracy.png)
 
 ### Demo
-![Detection Demo](demo/detection.gif)
-[Video: [CSC173_YourLastName_Final.mp4](demo/CSC173_YourLastName_Final.mp4)]
+![Detection Demo](results/detection.gif)
+Video: see [`presentation-link.md`](presentation-link.md)
 
 ## Discussion
 - Strengths: [e.g., Handles occluded trash well]
@@ -91,24 +91,18 @@ model.train(data='dataset.yaml', epochs=100, imgsz=640)
 ## Installation
 1. Clone your course repo and enter this folder:
    ```bash
-   git clone https://github.com/yourusername/<your-course-repo>
-   cd <your-course-repo>/final-project
+   git clone https://github.com/yourusername/student-csc173-repository
+   cd student-csc173-repository/final-project
    ```
 2. Install deps: `pip install -r requirements.txt`
-3. Download weights: See `models/` or run `download_weights.sh`
+3. Run the notebooks in `notebooks/` in order. If the weights are too large for GitHub, put a download link in `results/README.md`.
 
-**requirements.txt:**
-```
-torch>=2.0
-ultralytics
-opencv-python
-albumentations
-```
+See [`requirements.txt`](requirements.txt).
 
 ## References
 [1] Jocher, G., et al. "YOLOv8," Ultralytics, 2023.  
 [2] Deng, J., et al. "ImageNet: A large-scale hierarchical image database," CVPR, 2009.
 
-## GitHub Pages
-View this project site: [https://yourusername.github.io/<your-course-repo>/final-project/](https://yourusername.github.io/<your-course-repo>/final-project/)
+## Presentation
+Slides and demo video links: [`presentation-link.md`](presentation-link.md)
 
