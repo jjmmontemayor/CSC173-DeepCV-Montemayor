@@ -1,7 +1,7 @@
 # CSC173 Deep Computer Vision Project Progress Report
 **Student:** [Your Name], [ID]  
 **Date:** [Progress Submission Date]  
-**Repository:** [https://github.com/yourusername/CSC173-DeepCV-YourLastName](https://github.com/yourusername/CSC173-DeepCV-YourLastName)  
+**Repository:** [https://github.com/yourusername/&lt;your-course-repo&gt;/tree/main/final-project](https://github.com/yourusername/<your-course-repo>/tree/main/final-project)  
 
 
 ## 📊 Current Status
